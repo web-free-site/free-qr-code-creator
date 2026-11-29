@@ -228,7 +228,12 @@ write(
   })
 )
 
-const GUIDE_PATHS = ["/how-to-create-a-wifi-qr-code/", "/how-to-make-a-qr-code-for-a-website/"]
+const GUIDE_PATHS = [
+  '/how-to-create-a-wifi-qr-code/',
+  '/how-to-make-a-qr-code-for-a-website/',
+  '/how-to-make-a-qr-code-for-a-business-card/',
+  '/how-to-make-a-qr-code-for-a-pdf-or-google-drive-file/'
+]
 const urls = [
   '/',
   '/fr/',
